@@ -5,3 +5,9 @@
 
 [functions]
   node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/"
+  to = "/indexconsulting.html"
+  status = 200
+  force = true
